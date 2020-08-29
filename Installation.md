@@ -1,5 +1,4 @@
-# Installing<br>
-Manual Installation : <br>
+# Manual Installation : <br>
  1 - Install Java 14<br>
  --- Ubuntu 14.04 - <a href="https://www.atlantic.net/hipaa-compliant-cloud-storage/how-to-install-java-ubuntu-14-04/">Click Here</a><br>
  --- Ubuntu 18.04 - <a href="https://computingforgeeks.com/install-oracle-java-openjdk-14-on-ubuntu-debian-linux/">Click Here</a><br>
@@ -11,6 +10,6 @@ Manual Installation : <br>
  6 - Restart your bot and input any required settings.<br>
  7 - Make sure to edit the /staff/groups.json file with the admin role settings to make sure all commands work for you.<br><br>
  
-Pterodactyl Panel : <br>
+# Pterodactyl Panel : <br>
  This egg supports Java 11, Python 3.6, NodeJS 12, and the Microsoft .NET Framework. <br>
  https://api.xilla.net/download/egg-xilla-discord-core.json
