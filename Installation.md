@@ -37,7 +37,7 @@ Lastly<br>
 
 If you want modules<br>
  4 - Install any modules you'd like and restart the server.<br>
- 5 - Edit their appropriate settings in the /plugins/DiscordCore/modules/ folder.<br><br>
+ 5 - Edit their appropriate settings in the /modules/ folder.<br><br>
 
 Lastly<br>
  6 - Follow our setup guide for more help <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
