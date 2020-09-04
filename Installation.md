@@ -9,7 +9,7 @@ If you want modules<br>
  6 - Edit their appropriate settings in the /plugins/DiscordCore/modules/ folder.<br><br>
 
 Lastly<br>
- 7 - Follow our setup guide <a href="#">here</a>.<br><br>
+ 7 - Follow our setup guide <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
 
 # Manual Installation : <br>
  1 - Install Java 8 or later<br>
@@ -21,7 +21,7 @@ Lastly<br>
  4 - Run the bot, and input your settings. (screen java -jar "Xilla Discord Core-2.0.0.jar")<br>
  5 - Download the modules you want, and put them in the /modules/ folder.<br>
  6 - Restart your bot and input any required settings.<br>
- 7 - Follow our setup guide <a href="#">here</a>.<br><br>
+ 7 - Follow our setup guide <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
  
 # Pterodactyl Panel : <br>
  This egg supports Java 11, Python 3.6, NodeJS 12, and the Microsoft .NET Framework. <br>
