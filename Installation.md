@@ -1,5 +1,15 @@
+# As a Plugin: <br>
+ 1 - Put the core in the plugins folder.<br>
+ 2 - Restart your server.<br>
+ 3 - Go to /plugins/DiscordCore/settings.json and input your bot token and other settings.<br>
+ 4 - Restart the server again.<br><br>
+
+If you want modules<br>
+ 5 - Install any modules you'd like and restart the server.<br>
+ 6 - Edit their appropriate settings in the /plugins/DiscordCore/modules/ folder.<br><br>
+
 # Manual Installation : <br>
- 1 - Install Java 14<br>
+ 1 - Install Java 8 or later<br>
  --- Ubuntu 14.04 - <a href="https://www.atlantic.net/hipaa-compliant-cloud-storage/how-to-install-java-ubuntu-14-04/">Click Here</a><br>
  --- Ubuntu 18.04 - <a href="https://computingforgeeks.com/install-oracle-java-openjdk-14-on-ubuntu-debian-linux/">Click Here</a><br>
  --- CentOS 7 / 8 or Fedora - <a href="https://computingforgeeks.com/install-oracle-java-openjdk-14-on-centosfedora-linux/">Click Here</a><br>
@@ -12,4 +22,5 @@
  
 # Pterodactyl Panel : <br>
  This egg supports Java 11, Python 3.6, NodeJS 12, and the Microsoft .NET Framework. <br>
+ Download the egg from the link below, then add it to your panel. <a href="https://github.com/parkervcp/eggs#how-to-import-an-egg">How to install an egg? Click here.</a><br>
  https://api.xilla.net/download/egg-xilla-discord-core.json
