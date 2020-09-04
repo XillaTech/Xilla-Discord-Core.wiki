@@ -20,11 +20,11 @@ Lastly<br>
  3 - Make sure your linux installation has screen installed, if not, please install it. (Ubuntu: sudo apt-get install screen) (CentOS / Fedora: sudo yum install screen)<br>
  4 - Run the bot, and input your settings. (screen java -jar "Xilla Discord Core-2.0.0.jar")<br><br>
 
-If you want modules
+If you want modules<br>
  5 - Download the modules you want, and put them in the /modules/ folder.<br>
  6 - Restart your bot and input any required settings.<br><br>
 
-Lastly
+Lastly<br>
  7 - Follow our setup guide for more help <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
  
 # Pterodactyl Panel : <br>
