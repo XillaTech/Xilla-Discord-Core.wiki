@@ -9,7 +9,7 @@ If you want modules<br>
  6 - Edit their appropriate settings in the /plugins/DiscordCore/modules/ folder.<br><br>
 
 Lastly<br>
- 7 - Follow our setup guide <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
+ 7 - Follow our setup guide for more help <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
 
 # Manual Installation : <br>
  1 - Install Java 8 or later<br>
@@ -19,11 +19,25 @@ Lastly<br>
  2 - Download the bot from <a href="https://github.com/Alontrle/Xilla-Discord-Core/blob/master/Xilla-Discord-Core-v2/build/libs/Xilla%20Discord%20Core-2.0.0.jar">here</a><br>
  3 - Make sure your linux installation has screen installed, if not, please install it. (Ubuntu: sudo apt-get install screen) (CentOS / Fedora: sudo yum install screen)<br>
  4 - Run the bot, and input your settings. (screen java -jar "Xilla Discord Core-2.0.0.jar")<br>
+
+If you want modules
  5 - Download the modules you want, and put them in the /modules/ folder.<br>
  6 - Restart your bot and input any required settings.<br>
- 7 - Follow our setup guide <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
+
+Lastly
+ 7 - Follow our setup guide for more help <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
  
 # Pterodactyl Panel : <br>
  This egg supports Java 11, Python 3.6, NodeJS 12, and the Microsoft .NET Framework. <br>
- Download the egg from the link below, then add it to your panel. <a href="https://github.com/parkervcp/eggs#how-to-import-an-egg">How to install an egg? Click here.</a><br>
- https://api.xilla.net/download/egg-xilla-discord-core.json
+ https://api.xilla.net/download/egg-xilla-discord-core.json<br><br>
+ 
+ 1 - Download the egg from the link above, then add it to your panel. <a href="https://github.com/parkervcp/eggs#how-to-import-an-egg">How to install an egg? Click here.</a>
+ 2 - Create a pterodactyl server with the egg selected.
+ 3 - Start the server, and input the settings in the command line interface.
+
+If you want modules<br>
+ 4 - Install any modules you'd like and restart the server.<br>
+ 5 - Edit their appropriate settings in the /plugins/DiscordCore/modules/ folder.<br><br>
+
+Lastly<br>
+ 6 - Follow our setup guide for more help <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
