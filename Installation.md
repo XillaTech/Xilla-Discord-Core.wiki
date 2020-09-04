@@ -1,4 +1,4 @@
-# As a Plugin: <br>
+# As a Plugin : <br>
  1 - Put the core in the plugins folder.<br>
  2 - Restart your server.<br>
  3 - Go to /plugins/DiscordCore/settings.json and input your bot token and other settings.<br>
