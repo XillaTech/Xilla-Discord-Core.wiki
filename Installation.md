@@ -18,11 +18,11 @@ Lastly<br>
  --- CentOS 7 / 8 or Fedora - <a href="https://computingforgeeks.com/install-oracle-java-openjdk-14-on-centosfedora-linux/">Click Here</a><br>
  2 - Download the bot from <a href="https://github.com/Alontrle/Xilla-Discord-Core/blob/master/Xilla-Discord-Core-v2/build/libs/Xilla%20Discord%20Core-2.0.0.jar">here</a><br>
  3 - Make sure your linux installation has screen installed, if not, please install it. (Ubuntu: sudo apt-get install screen) (CentOS / Fedora: sudo yum install screen)<br>
- 4 - Run the bot, and input your settings. (screen java -jar "Xilla Discord Core-2.0.0.jar")<br>
+ 4 - Run the bot, and input your settings. (screen java -jar "Xilla Discord Core-2.0.0.jar")<br><br>
 
 If you want modules
  5 - Download the modules you want, and put them in the /modules/ folder.<br>
- 6 - Restart your bot and input any required settings.<br>
+ 6 - Restart your bot and input any required settings.<br><br>
 
 Lastly
  7 - Follow our setup guide for more help <a href="https://github.com/XillaTech/Xilla-Discord-Core/wiki/Setup">here</a>.<br><br>
@@ -31,9 +31,9 @@ Lastly
  This egg supports Java 11, Python 3.6, NodeJS 12, and the Microsoft .NET Framework. <br>
  https://api.xilla.net/download/egg-xilla-discord-core.json<br><br>
  
- 1 - Download the egg from the link above, then add it to your panel. <a href="https://github.com/parkervcp/eggs#how-to-import-an-egg">How to install an egg? Click here.</a>
- 2 - Create a pterodactyl server with the egg selected.
- 3 - Start the server, and input the settings in the command line interface.
+ 1 - Download the egg from the link above, then add it to your panel. <a href="https://github.com/parkervcp/eggs#how-to-import-an-egg">How to install an egg? Click here.</a><br>
+ 2 - Create a pterodactyl server with the egg selected.<br>
+ 3 - Start the server, and input the settings in the command line interface.<br><br>
 
 If you want modules<br>
  4 - Install any modules you'd like and restart the server.<br>
