@@ -39,9 +39,10 @@ From there, you will need to make a module.json folder in the projects resource 
 
 Then you will need to of course make you main class and package to match the module file. Once this is done, the class should extend the JavaModule class. You then override the onEnable() and onDisable() classes. You can look at the example below for a sample of what it should look like when your complete.
 
+```
 import net.xilla.discordcore.api.module.JavaModule;
 
-```public class Main extends JavaModule {
+public class Main extends JavaModule {
     
     public Main() {
         super("My Module", "1.0.0");
@@ -58,3 +59,4 @@ import net.xilla.discordcore.api.module.JavaModule;
     }
     
 }
+```
