@@ -71,3 +71,12 @@ public class Main extends JavaModule {
     
 }
 ```
+
+# Creating a Command
+Coming soon...
+
+# Handling Events
+Coming soon...
+
+# Discord Forms
+Coming soon...
