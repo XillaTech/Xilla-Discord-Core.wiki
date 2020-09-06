@@ -7,9 +7,9 @@ Make sure to replace TAG with the latest version release.[![](https://jitpack.io
 
 Maven<br>
 	<repositories>
-		<repository>`
-		    <id>jitpack.io</id>`
-		    <url>https://jitpack.io</url>`
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
 		</repository>
 	</repositories><br>
 	<dependency>
