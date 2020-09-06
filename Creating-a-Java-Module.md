@@ -7,26 +7,26 @@ Make sure to replace TAG with the latest version release.[![](https://jitpack.io
 
 Maven<br>
 `	<repositories>`
-`		<repository>`
-`		    <id>jitpack.io</id>`
-`		    <url>https://jitpack.io</url>`
-`		</repository>`
-`	</repositories>`<br>
-`	<dependency>`
-`	    <groupId>com.github.XillaTech</groupId>`
-`	    <artifactId>Xilla-Discord-Core</artifactId>`
-`	    <version>TAG</version>`
-`	</dependency>`<br>
+`		<repository>`<br>
+`		    <id>jitpack.io</id>`<br>
+`		    <url>https://jitpack.io</url>`<br>
+`		</repository>`<br>
+`	</repositories>`<br><br>
+`	<dependency>`<br>
+`	    <groupId>com.github.XillaTech</groupId>`<br>
+`	    <artifactId>Xilla-Discord-Core</artifactId>`<br>
+`	    <version>TAG</version>`<br>
+`	</dependency>`<br><br>
 
 Gradle<br>
-`	allprojects {
-		repositories {
-			...
-			maven { url 'https://jitpack.io' }
-		}
-	}`<br>
-`	dependencies {
-	        implementation 'com.github.XillaTech:Xilla-Discord-Core:TAG'
-	}`<br>
+`	allprojects {`<br>
+`		repositories {`<br>
+`			...`<br>
+`			maven { url 'https://jitpack.io' }`<br>
+`		}`<br>
+`	}`<br><br>
+`	dependencies {`<br>
+`	        implementation 'com.github.XillaTech:Xilla-Discord-Core:TAG'`<br>
+	}`<br><br>
 
 Once this is done, you're ready to start making the actual module.<br>
