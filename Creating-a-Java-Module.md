@@ -27,6 +27,6 @@ Gradle<br>
 `	}`<br><br>
 `	dependencies {`<br>
 `	        implementation 'com.github.XillaTech:Xilla-Discord-Core:TAG'`<br>
-	}`<br><br>
+`	}`<br><br>
 
 Once this is done, you're ready to start making the actual module.<br>
