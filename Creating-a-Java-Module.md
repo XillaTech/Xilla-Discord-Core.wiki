@@ -3,7 +3,7 @@ This guide assumes you have a basic knowledge of java, and setting up projects i
 
 # Getting started.<br>
 First you need to setup the dependency so you can begin making the bot.<br>
-Make sure to replace TAG with the latest version release.[![](https://jitpack.io/v/XillaTech/Xilla-Discord-Core.svg)](https://jitpack.io/#XillaTech/Xilla-Discord-Core)<br><br>
+Make sure to replace TAG with the latest version release.<br>[![](https://jitpack.io/v/XillaTech/Xilla-Discord-Core.svg)](https://jitpack.io/#XillaTech/Xilla-Discord-Core)<br><br>
 
 Maven<br>
 ```
