@@ -6,7 +6,7 @@ First you need to setup the dependency so you can begin making the bot.<br>
 Make sure to replace TAG with the latest version release.[![](https://jitpack.io/v/XillaTech/Xilla-Discord-Core.svg)](https://jitpack.io/#XillaTech/Xilla-Discord-Core)<br><br>
 
 Maven<br>
-`	<repositories><br>
+`	<repositories>\n
 		<repository>
 		    <id>jitpack.io</id>
 		    <url>https://jitpack.io</url>
