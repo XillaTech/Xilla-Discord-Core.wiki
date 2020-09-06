@@ -14,7 +14,6 @@ Maven<br>
 		</repository>
 	</repositories>
 ```
-<br>
 
 ```
 	<dependency>
@@ -26,15 +25,20 @@ Maven<br>
 <br>
 
 Gradle<br>
-`	allprojects {`<br>
-`		repositories {`<br>
-`			...`<br>
-`			maven { url 'https://jitpack.io' }`<br>
-`		}`<br>
-`	}`<br><br>
-`	dependencies {`<br>
-`	        implementation 'com.github.XillaTech:Xilla-Discord-Core:TAG'`<br>
-`	}`<br><br>
+```
+	allprojects {
+		repositories {
+			...
+			maven { url 'https://jitpack.io' }
+		}
+	}
+```
+
+```
+	dependencies {
+	        implementation 'com.github.XillaTech:Xilla-Discord-Core:TAG'
+	}
+```
 
 # Setting up the project<br>
 Once this is done, you're ready to start making the actual module.<br>
