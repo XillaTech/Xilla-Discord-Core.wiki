@@ -13,14 +13,14 @@ Maven<br>
 		    <url>https://jitpack.io</url>
 		</repository>
 	</repositories>
-```<br>
+``` <br>
 ```
 	<dependency>
 	    <groupId>com.github.XillaTech</groupId>
 	    <artifactId>Xilla-Discord-Core</artifactId>
 	    <version>TAG</version>
 	</dependency>
-```<br>
+``` <br>
 
 Gradle<br>
 `	allprojects {`<br>
