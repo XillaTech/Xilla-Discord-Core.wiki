@@ -56,5 +56,5 @@ import net.xilla.discordcore.api.module.JavaModule;
     public void onDisable() {
         // Do Stuff
     }
-     
-}```
+    
+}
