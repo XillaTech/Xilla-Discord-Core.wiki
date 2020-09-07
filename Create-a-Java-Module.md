@@ -50,6 +50,8 @@ From there, you will need to make a module.json folder in the projects resource 
 
 Then you will need to of course make you main class and package to match the module file. Once this is done, the class should extend the JavaModule class. You then override the onEnable() and onDisable() classes. You can look at the example below for a sample of what it should look like when your complete.
 
+Also whenever naming a working, manager, or settings file from the core. The common convention is to either do a three letter identifier, then the name of the worker/manager/settings. You can also do your project name, then the name of the worker/manager/settings. For example, if you're making a manager class to handle players for your rpg bot, you could do something like "MRP.Players" or "MyRPGBot.Players". You can only have one manager, worker, or settings per identifier. Having multiple will cause issues, so make sure yours is unique and not in use.
+
 ```
 import net.xilla.discordcore.api.module.JavaModule;
 
