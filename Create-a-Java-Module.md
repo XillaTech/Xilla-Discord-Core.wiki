@@ -112,6 +112,7 @@ commandBuilder.setCommandExecutor((commandData -> {
     
     return new CoreCommandResponse(commandData).setEmbed(embedBuilder.build());
 }));
+commandBuilder.build();
 ```
 
 # Handling Events
