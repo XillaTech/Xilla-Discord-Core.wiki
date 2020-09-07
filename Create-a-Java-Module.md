@@ -85,7 +85,9 @@ Available Methods<br>
 * [Optional] setActivators(String... activators) - Set the aliases available for the command.<br>
 * [Reccomended] setDescription(String description) - Can be used to set the description of the command.<br>
 * [Required] setCommandExecutor(CommandExecutor commandExecutor) - Used to set the code that will execute when the command is sent.<br>
-* [Required] build() - Used to build and finalize the command, and inject it into the core.<br>
+* [Required] build() - Used to build and finalize the command, and inject it into the core.<br><br>
+
+The <a href="https://github.com/Alontrle/TobiasLibrary/blob/master/src/main/java/com/tobiassteely/tobiasapi/command/CommandExecutor.java">CommandExecutor</a> is a interface that takes one input, a <a href="https://github.com/Alontrle/TobiasLibrary/blob/master/src/main/java/com/tobiassteely/tobiasapi/command/CommandData.java">CommandData</a> object. And it requires one output, a <a href="https://github.com/XillaTech/Xilla-Discord-Core/blob/master/src/main/java/net/xilla/discordcore/command/response/CoreCommandResponse.java">CoreCommandResponse</a>. There is more information about each if you click on their names. I am not going in depth here, however I have provided an example below. In the example I use the interface to create a lambda expression for the CommandExecutor allowing you to create the command without making a new class. You can also make a class that implements the CommandExecutor if you so desire.<br><br>
 
 Example<br>
 ```java
