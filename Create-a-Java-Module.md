@@ -72,8 +72,45 @@ public class Main extends JavaModule {
 }
 ```
 
-# Creating a Command
-Coming soon...
+# Creating a Command<br>
+To make a command, there are two ways. I will go over the simplier, streamlined process as the other method is fairly complicated and in my honest opinion should not be used anymore. However, the new system is just a simplified extension of that system. Anyways, I will be going over the CommandBuilder.<br><br>
+
+This class takes two arguments to create, or a third to enable console support. The first parameter is the module identifier used for the help command. The second, is the name of the command. From there you can add additional settings, and you must add a command executor.<br><br>
+
+Available Methods<br>
+* [Optional] setName(String name) - Can be used to change the name of the command.<br>
+* [Optional] setUsage(String usage) - Show the user how to use the command.<br>
+* [Optional] setModule(String module) - Change the help command identifier.<br>
+* [Optional] setPermission(String permission) - Set the permission required to run the command.<br>
+* [Optional] setActivators(String... activators) - Set the aliases available for the command.<br>
+* [Reccomended] setDescription(String description) - Can be used to set the description of the command.<br>
+* [Required] setCommandExecutor(CommandExecutor commandExecutor) - Used to set the code that will execute when the command is sent.<br>
+* [Required] build() - Used to build and finalize the command, and inject it into the core.<br>
+
+Example<br>
+```java
+CommandBuilder commandBuilder = new CommandBuilder("Example Module", "Test");
+commandBuilder.setDescription("This is an example to show the command builder!");
+commandBuilder.setActivators("test", "t");
+commandBuilder.setUsage("test (message)");
+commandBuilder.setCommandExecutor((commandData -> {
+    EmbedBuilder embedBuilder = new EmbedBuilder();
+    embedBuilder.setTitle("Test Command");
+    embedBuilder.setColor(DiscordAPI.getColor());
+    
+    StringBuilder stringBuilder = new StringBuilder();
+    for(int i = 0; i < commandData.getArgs().length; i++) {
+        stringBuilder.append(commandData.getArgs()[i]);
+        if(i != commandData.getArgs().length - 1) {
+            stringBuilder.append(" ");   
+        }
+    }
+    
+    embedBuilder.setDescription(stringBuilder);
+    
+    return new CoreCommandResponse(commandData).setEmbed(embedBuilder.build());
+}));
+```
 
 # Handling Events
 Coming soon...
