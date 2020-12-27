@@ -8,7 +8,7 @@ If you are running the bot as a bungee or spigot plugin, you will need to naviga
 
 Once your bot is online, you will need to give yourself access to core-admin features. This can be done via the user manager command, or the group manager command. You can run these commands through console to give yourself access to the commands.<br>
 
-Command: -um (guild id) add (permission) (user id/user tag)<br>
+Command: -um (guild id) add (permission) (user id or user tag)<br>
 Standalone: um 605983021501382656 add core.* Tobias S.#7033<br>
 Spigot/Bungee: /discordcore um 605983021501382656 add core.* 146463109727387648<br><br>
 
