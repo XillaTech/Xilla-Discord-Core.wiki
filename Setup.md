@@ -4,7 +4,9 @@ If you are running the bot on it's own, it will prompt you with a command line b
 
 If you are running the bot as a bungee or spigot plugin, you will need to navigate to /plugins/DiscordCore/settings.json and edit it with your favorite text editor.<br>
 
-**Make sure to turn the bot off when editing any settings files!**<br><br>
+**Make sure to turn the bot off when editing any settings files!**<br>
+
+Once your bot is online, you will need to give yourself access to core-admin features. This can be done via the user manager command, or the group manager command. You can run these commands through console to give yourself access to the commands.<br>
 
 # Commands <br>
  Help - Get your available commands<br>
