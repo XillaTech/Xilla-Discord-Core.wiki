@@ -32,7 +32,7 @@ Lastly<br>
  --- CentOS 7 / 8 or Fedora - <a href="https://computingforgeeks.com/install-oracle-java-openjdk-14-on-centosfedora-linux/">Click Here</a><br>
  2 - Download the bot from <a href="https://api.xilla.net/download/Xilla-Discord-Core-latest.jar">here</a> (if not using a premium module)<br>
  3 - Make sure your linux installation has screen installed, if not, please install it. (Ubuntu: sudo apt-get install screen) (CentOS / Fedora: sudo yum install screen)<br>
- 4 - Run the bot, and input your settings. (screen java -jar "Xilla Discord Core-2.0.0.jar")<br><br>
+ 4 - Run the bot, and input your settings. (screen java -jar "(file name).jar")<br><br>
 
 If you want modules<br>
  5 - Download the modules you want, and put them in the /modules/ folder.<br>
