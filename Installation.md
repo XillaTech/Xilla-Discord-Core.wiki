@@ -4,7 +4,7 @@
  3 - Go to /plugins/DiscordCore/settings.json and input your bot token and other settings.<br>
  4 - Restart the server again.<br><br>
 
-If you want modules<br>
+If you want to add additional modules<br>
  5 - Install any modules you'd like and restart the server.<br>
  6 - Edit their appropriate settings in the /plugins/DiscordCore/modules/ folder.<br><br>
 
@@ -18,7 +18,7 @@ Lastly<br>
  2 - Download the core bot from <a href="https://api.xilla.net/download/Xilla-Discord-Core-latest.jar">here</a> (if not using a premium module)<br>
  3 - Run the bot from the command prompt, and input your settings. (java -jar "(file name).jar")<br><br>
 
-If you want modules<br>
+If you want to add additional modules<br>
  4 - Download the modules you want, and put them in the /modules/ folder.<br>
  5 - Restart your bot and input any required settings.<br><br>
 
@@ -34,7 +34,7 @@ Lastly<br>
  3 - Make sure your linux installation has screen installed, if not, please install it. (Ubuntu: sudo apt-get install screen) (CentOS / Fedora: sudo yum install screen)<br>
  4 - Run the bot, and input your settings. (screen java -jar "(file name).jar")<br><br>
 
-If you want modules<br>
+If you want to add additional modules<br>
  5 - Download the modules you want, and put them in the /modules/ folder.<br>
  6 - Restart your bot and input any required settings.<br><br>
 
@@ -49,7 +49,7 @@ Lastly<br>
  2 - Create a pterodactyl server with the egg selected.<br>
  3 - Start the server, and input the settings in the command line interface.<br><br>
 
-If you want modules<br>
+If you want to add additional modules<br>
  4 - Install any modules you'd like and restart the server.<br>
  5 - Edit their appropriate settings in the /modules/ folder.<br><br>
 
