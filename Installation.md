@@ -16,7 +16,7 @@ Lastly<br>
  --- Java - <a href="https://www.java.com/en/download/">Click Here</a><br>
 
  2 - Download the core bot from <a href="https://api.xilla.net/download/Xilla-Discord-Core-latest.jar">here</a> (if not using a premium module)<br>
- 3 - Run the bot from the command prompt, and input your settings. (java -jar "Xilla Discord Core-2.0.0.jar")<br><br>
+ 3 - Run the bot from the command prompt, and input your settings. (java -jar "(file name).jar")<br><br>
 
 If you want modules<br>
  4 - Download the modules you want, and put them in the /modules/ folder.<br>
