@@ -15,7 +15,7 @@ Lastly<br>
  1 - Install Java 8 or later<br>
  --- Java - <a href="https://www.java.com/en/download/">Click Here</a><br>
 
- 2 - Download the core bot from <a href="https://api.xilla.net/download/Xilla-Discord-Core-latest.jar">here</a> (if not using a premium module)<br>
+ 2 - Download the core bot from <a href="https://api.xilla.net/download/Xilla-Discord-Core-latest.jar">here</a> (premium modules can be ran on their own, the core is NOT needed for those)<br>
  3 - Run the bot from the command prompt, and input your settings. (java -jar "(file name).jar")<br><br>
 
 If you want to add additional modules<br>
@@ -30,7 +30,7 @@ Lastly<br>
  --- Ubuntu 14.04 - <a href="https://www.atlantic.net/hipaa-compliant-cloud-storage/how-to-install-java-ubuntu-14-04/">Click Here</a><br>
  --- Ubuntu 18.04 - <a href="https://computingforgeeks.com/install-oracle-java-openjdk-14-on-ubuntu-debian-linux/">Click Here</a><br>
  --- CentOS 7 / 8 or Fedora - <a href="https://computingforgeeks.com/install-oracle-java-openjdk-14-on-centosfedora-linux/">Click Here</a><br>
- 2 - Download the bot from <a href="https://api.xilla.net/download/Xilla-Discord-Core-latest.jar">here</a> (if not using a premium module)<br>
+ 2 - Download the bot from <a href="https://api.xilla.net/download/Xilla-Discord-Core-latest.jar">here</a> (premium modules can be ran on their own, the core is NOT needed for those)<br>
  3 - Make sure your linux installation has screen installed, if not, please install it. (Ubuntu: sudo apt-get install screen) (CentOS / Fedora: sudo yum install screen)<br>
  4 - Run the bot, and input your settings. (screen java -jar "(file name).jar")<br><br>
 
