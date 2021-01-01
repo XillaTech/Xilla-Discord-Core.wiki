@@ -118,7 +118,8 @@ commandBuilder.build();
 ```
 
 # Handling Events
-Coming soon...
+Event Handling: https://github.com/DV8FromTheWorld/JDA/wiki/1)-Events
+Events : https://github.com/DV8FromTheWorld/JDA/wiki/8)-List-of-Events
 
 # Discord Forms
 Coming soon...
