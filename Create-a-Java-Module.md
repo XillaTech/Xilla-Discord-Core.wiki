@@ -96,6 +96,7 @@ Example<br>
 CommandBuilder commandBuilder = new CommandBuilder("Example Module", "Test");
 commandBuilder.setDescription("This is an example to show the command builder!");
 commandBuilder.setActivators("test", "t");
+commandBuilder.setPermission("sample.perm");
 commandBuilder.setUsage("test (message)");
 commandBuilder.setCommandExecutor((commandData -> {
     EmbedBuilder embedBuilder = new EmbedBuilder();
@@ -117,9 +118,9 @@ commandBuilder.setCommandExecutor((commandData -> {
 commandBuilder.build();
 ```
 
-# Handling Events
-Event Handling: https://github.com/DV8FromTheWorld/JDA/wiki/1)-Events
-Events : https://github.com/DV8FromTheWorld/JDA/wiki/8)-List-of-Events
+# Handling Events<br>
+Event Handling: https://github.com/DV8FromTheWorld/JDA/wiki/1)-Events<br>
+Events : https://github.com/DV8FromTheWorld/JDA/wiki/8)-List-of-Events<br><br>
 
-# Discord Forms
+# Discord Forms<br>
 Coming soon...
