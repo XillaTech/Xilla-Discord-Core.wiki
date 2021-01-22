@@ -1,3 +1,6 @@
+# Important Information<br>
+ As of version 2.0.3, premium modules will no longer support being ran in embedded mode. Embedded mode is unable to use some of the new API features and is deprecated. You must install the discord core as the main server jar, then install the premium module as a discord core module.
+
 # As a Plugin : <br>
  1 - Put the core in the plugins folder.<br>
  2 - Restart your server.<br>
